@@ -39,8 +39,6 @@ public sealed class PacketDecoder
 
     public event EventHandler<string>? DecodeWarning;
 
-    public int BufferedBytes => _writeIndex - _readIndex;
-
     public void Receive(ReadOnlySpan<byte> rawData)
     {
         if (rawData.IsEmpty)
