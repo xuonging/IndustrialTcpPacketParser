@@ -29,7 +29,7 @@ public sealed class PacketDecoder
 
         if (initialCapacity > _maxPacketSize)
         {
-            throw new ArgumentOutOfRangeException(nameof(initialCapacity));
+            initialCapacity = _maxPacketSize;
         }
 
         _buffer = new byte[initialCapacity];

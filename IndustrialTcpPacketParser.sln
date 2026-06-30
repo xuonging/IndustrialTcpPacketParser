@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndustrialTcpPacketParser.D
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndustrialTcpPacketParser", "IndustrialTcpPacketParser\IndustrialTcpPacketParser.csproj", "{21AA199B-277A-4C0F-BAB9-878F0E6F9288}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndustrialTcpPacketParser.Tests", "IndustrialTcpPacketParser.Tests\IndustrialTcpPacketParser.Tests.csproj", "{615A8622-7970-4C1F-BDB8-1A8C462FB22B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{21AA199B-277A-4C0F-BAB9-878F0E6F9288}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{21AA199B-277A-4C0F-BAB9-878F0E6F9288}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{21AA199B-277A-4C0F-BAB9-878F0E6F9288}.Release|Any CPU.Build.0 = Release|Any CPU
+		{615A8622-7970-4C1F-BDB8-1A8C462FB22B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{615A8622-7970-4C1F-BDB8-1A8C462FB22B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{615A8622-7970-4C1F-BDB8-1A8C462FB22B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{615A8622-7970-4C1F-BDB8-1A8C462FB22B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
